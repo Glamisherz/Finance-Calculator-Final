@@ -15,9 +15,9 @@ export default defineConfig({
       "@assets": path.resolve(__dirname, "attached_assets"),
     },
   },
-  root: ".", // ab root current folder hai
+  root: ".", 
   build: {
-    outDir: "dist/public", // output dist/public me jaega
+    outDir: "dist/",
     emptyOutDir: true,
   },
   server: {
